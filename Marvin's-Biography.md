@@ -1,0 +1,1 @@
+This will be my biography. We can all do individual biographies and merge them all into one biography later, sort of like a company "About Us," page.
