@@ -1,1 +1,1 @@
-To be filled out by March 4th
+Ethan is a current Computer Science major at California State University, East Bay. He has experience programming in JavaScript, Java, Python, and C++. He is now currently exploring MIPS architecture and registers via MARS. He has also studied Data Science in a course separate from college work.
