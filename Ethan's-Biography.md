@@ -1,2 +1,2 @@
-https://github.com/LoganMichael925/CS-230-Group-2/issues/1#issue-822548862
+![Ethan Bio Pic](https://user-images.githubusercontent.com/70921451/110037765-b4f84a00-7cf3-11eb-822b-d5220d667e62.png)
 Ethan is a current Computer Science major at California State University, East Bay with a goal to earn a Bachelor's Degree in this field. He has experience programming in JavaScript, Java, Python, and C++. He is now currently exploring MIPS architecture and registers via MARS. He has also studied Data Science in a course separate from college work. He is fairly new to networking, but he hopes to improve on this skill in his Computing & Responsibility class that he is taking currently.
