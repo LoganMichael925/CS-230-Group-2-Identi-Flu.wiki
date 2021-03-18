@@ -1,3 +1,5 @@
-![image](https://user-images.githubusercontent.com/54920321/110020937-ffbb9700-7cde-11eb-8089-082053571884.png)
+[
+![Pic Small for Wiki](https://user-images.githubusercontent.com/54920321/111697284-9b2a2d00-87f2-11eb-8dae-59266e5201fb.jpg)
+](url)
 
 Logan Michael, born and raised in the East Bay Area, has always had a love and affinity for technology while striving to learn how things work. At 19, he built his first computer and still loves tuning up his rig as a hobby. Logan has earned three Associate Degrees from Laney College, and is currently pursuing his Bachelor’s in Computer Science at CSUEB. He is proficient in C++, C, Java, and is currently teaching himself Python, Javascript, and other front end applications along with project management tools. Logan’s current goal is to become a full stack developer and create his own start up. He also has a fond interest in neural networks and artificial intelligence. Logan believes that there is untouched potential that we have yet to achieve in this field, and that the applications of neural networks are endless. In Logan’s free time, he enjoys hiking in the East Bay Hills and enjoys learning how to play guitar. 
